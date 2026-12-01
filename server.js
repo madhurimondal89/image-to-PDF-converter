@@ -4,10 +4,54 @@ const path = require('path');
 const app = express();
 const port = process.env.PORT || 3000;
 
-app.use(express.static(path.join(__dirname, 'public')));
+app.disable('x-powered-by');
+
+// Security headers across all responses
+app.use((req, res, next) => {
+    res.setHeader('Strict-Transport-Security', 'max-age=31536000; includeSubDomains; preload');
+    res.setHeader('X-Content-Type-Options', 'nosniff');
+    res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+    res.setHeader(
+        'Content-Security-Policy',
+        [
+            "default-src 'self'",
+            "script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com",
+            "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com",
+            "font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com",
+            "img-src 'self' data: blob: https:",
+            "connect-src 'self' blob: https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net",
+            "frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com",
+            "object-src 'none'",
+            "base-uri 'self'"
+        ].join('; ')
+    );
+    next();
+});
+
+const LONG_CACHE_EXTS = new Set(['.js', '.css', '.png', '.jpg', '.jpeg', '.webp', '.svg', '.ico', '.woff2', '.webmanifest']);
+
+app.use(
+    express.static(path.join(__dirname, 'public'), {
+        setHeaders: (res, filePath) => {
+            const ext = path.extname(filePath).toLowerCase();
+            if (LONG_CACHE_EXTS.has(ext)) {
+                res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
+            } else {
+                res.setHeader('Cache-Control', 'public, max-age=300');
+            }
+        }
+    })
+);
 
 app.get('/', (req, res) => {
+    res.setHeader('Cache-Control', 'public, max-age=300');
     res.sendFile(path.join(__dirname, 'public', 'index.html'));
+});
+
+app.use((req, res) => {
+    res.status(404);
+    res.setHeader('Cache-Control', 'no-store');
+    res.sendFile(path.join(__dirname, 'public', '404.html'));
 });
 
 app.listen(port, () => {
