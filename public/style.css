@@ -203,6 +203,94 @@ p.subtitle {
     margin-top: var(--space-xs);
 }
 
+.alt-format-note {
+    margin-top: var(--space-sm);
+    font-size: var(--text-sm);
+    color: var(--color-muted);
+}
+
+.alt-format-note a,
+.guide-article a {
+    color: var(--color-accent-deep);
+    font-weight: 500;
+}
+
+.guide-article {
+    text-align: left;
+}
+
+.guide-article h1,
+.guide-article .subtitle {
+    text-align: left;
+    margin-left: 0;
+}
+
+.guide-article h2 {
+    font-family: var(--font-display);
+    font-size: var(--text-xl);
+    color: var(--color-ink);
+    margin-top: var(--space-lg);
+    margin-bottom: var(--space-xs);
+    max-width: none;
+}
+
+.guide-article p,
+.guide-article ul,
+.guide-article ol {
+    margin-bottom: var(--space-sm);
+    color: var(--color-ink-2);
+    line-height: 1.65;
+}
+
+.guide-article ul,
+.guide-article ol {
+    padding-left: var(--space-lg);
+}
+
+.guide-article li {
+    margin-bottom: var(--space-xs);
+}
+
+.table-wrap {
+    overflow-x: auto;
+    margin: var(--space-md) 0;
+}
+
+.format-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: var(--text-sm);
+}
+
+.format-table th,
+.format-table td {
+    text-align: left;
+    padding: var(--space-xs) var(--space-sm);
+    border-bottom: var(--rule-hair) solid var(--color-rule);
+}
+
+.format-table th {
+    font-weight: 500;
+    color: var(--color-ink);
+    background-color: var(--color-surface-tray);
+}
+
+.guide-cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+    margin-top: var(--space-lg);
+}
+
+.guide-cta .convert-btn {
+    width: auto;
+    text-decoration: none;
+}
+
+.guide-cta .zip-btn {
+    text-decoration: none;
+}
+
 /* Staging Queue (Dose sunken plastic tray) */
 .staging-area {
     margin-top: var(--space-md);
@@ -756,6 +844,11 @@ p.subtitle {
 .footer-links a:hover {
     color: var(--color-accent-soft);
     text-decoration: underline;
+}
+
+.footer-network {
+    padding-top: var(--space-sm);
+    border-top: var(--rule-hair) solid var(--color-ink-2);
 }
 
 .copyright-text {

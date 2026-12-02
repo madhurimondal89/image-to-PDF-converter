@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HEIC &amp; TIFF to PDF Converter - Free Online Browser Tool</title>
+    <meta name="description" content="Convert iPhone HEIC/HEIF photos and scanned TIFF/TIF documents (including multi-page TIFFs) to PDF directly in your browser. 100% private, zero server uploads.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="theme-color" content="#6a11cb">
+    <link rel="canonical" href="https://image-to-pdf.imagecompress.in/heic-tiff-to-pdf">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ImageCompress.in">
+    <meta property="og:url" content="https://image-to-pdf.imagecompress.in/heic-tiff-to-pdf">
+    <meta property="og:title" content="HEIC &amp; TIFF to PDF Converter - Free &amp; 100% Private">
+    <meta property="og:description" content="Convert iPhone HEIC/HEIF photos and multi-page TIFF scans to PDF directly in your browser with zero server uploads.">
+    <meta property="og:image" content="https://image-to-pdf.imagecompress.in/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="HEIC &amp; TIFF to PDF Converter - Free &amp; 100% Private">
+    <meta name="twitter:description" content="Convert iPhone HEIC/HEIF photos and scanned TIFF/TIF files to PDF locally in your browser.">
+    <meta name="twitter:image" content="https://image-to-pdf.imagecompress.in/og-image.png">
+
+    <link rel="icon" type="image/png" href="/icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <!-- AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8732458645979427" crossorigin="anonymous"></script>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "HEIC & TIFF to PDF Converter",
+      "url": "https://image-to-pdf.imagecompress.in/heic-tiff-to-pdf",
+      "description": "Free browser-based converter for iPhone HEIC/HEIF photos and multi-page TIFF/TIF scanned documents to PDF.",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript. Runs locally in modern browsers.",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": "Convert HEIC to PDF, Convert HEIF to PDF, Convert TIFF to PDF, Multi-page TIFF to PDF, Merge into single PDF",
+      "author": {
+        "@type": "Organization",
+        "name": "ImageCompress.in",
+        "url": "https://www.imagecompress.in/"
+      }
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [{
+        "@type": "Question",
+        "name": "How do I convert iPhone HEIC photos to PDF without uploading them?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Select your .heic or .heif files on this page and click Convert to PDF. Decoding and PDF generation happen completely inside your browser."
+        }
+      },{
+        "@type": "Question",
+        "name": "Are multi-page TIFF files supported?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Multi-page TIFF and TIF scanned documents are automatically decoded page by page and preserved as multi-page PDF documents."
+        }
+      },{
+        "@type": "Question",
+        "name": "Can I combine HEIC and TIFF files into one PDF?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Check 'Merge all into a single PDF' before converting to combine all selected HEIC, HEIF, TIFF, and TIF files in your chosen order."
+        }
+      }]
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@700&family=Instrument+Sans:wght@400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-container">
+            <a href="/" class="logo-link">
+                <img src="/logo.png" alt="ImageCompress.in Logo" class="header-logo">
+            </a>
+            <nav class="main-nav" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="/">Image to PDF</a></li>
+                    <li><a href="/heic-tiff-to-pdf" aria-current="page">HEIC &amp; TIFF to PDF</a></li>
+                    <li><a href="/guide">Guide</a></li>
+                    <li><a href="https://www.imagecompress.in/" target="_blank" rel="noopener noreferrer">Home</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="converter-container">
+            <h1>HEIC &amp; TIFF to PDF Converter</h1>
+            <p class="subtitle">Convert iPhone HEIC/HEIF photos and multi-page TIFF scans to PDF in your browser.</p>
+
+            <div id="status-toast" class="status-toast" role="alert" aria-live="assertive" style="display: none;"></div>
+
+            <form id="upload-form">
+                <label for="file-upload-input" class="file-upload-wrapper">
+                    <img src="/upload.png" alt="" aria-hidden="true" class="upload-area-icon"/>
+                    <p><strong>Click to browse</strong> or drag and drop your HEIC / TIFF files here</p>
+                    <p class="upload-limit">HEIC, HEIF, TIFF, TIF (up to 25 files, processed locally)</p>
+                    <input type="file" name="images" id="file-upload-input" class="sr-only" accept=".heic,.heif,.tif,.tiff,image/heic,image/heif,image/tiff" multiple>
+                </label>
+            </form>
+
+            <div id="staging-area" class="staging-area" style="display: none;">
+                <div class="staging-header">
+                    <span id="staging-count">0 files selected</span>
+                    <button type="button" id="clear-staging-btn" class="text-btn">Clear All</button>
+                </div>
+                <ul id="staging-list" class="staging-list"></ul>
+                <div class="conversion-options">
+                    <label class="option-group" for="page-size-select">
+                        <span>Page Size:</span>
+                        <select id="page-size-select" class="page-size-select">
+                            <option value="fit">Fit to Image (Original)</option>
+                            <option value="a4">A4 (Auto Orientation)</option>
+                            <option value="letter">US Letter (Auto Orientation)</option>
+                        </select>
+                    </label>
+                    <label class="option-group" for="margin-select">
+                        <span>Margin:</span>
+                        <select id="margin-select" class="page-size-select">
+                            <option value="0">None</option>
+                            <option value="20" selected>Small</option>
+                            <option value="48">Large</option>
+                        </select>
+                    </label>
+                    <label class="merge-option">
+                        <input type="checkbox" id="merge-pdf-checkbox">
+                        <span>Merge all into a single PDF</span>
+                    </label>
+                </div>
+                <button type="button" id="convert-btn" class="convert-btn">
+                    <i class="fas fa-file-pdf" aria-hidden="true"></i> Convert to PDF
+                </button>
+            </div>
+
+            <div id="progress-area" aria-live="polite" style="display: none;">
+                <p id="progress-text">Starting conversion…</p>
+                <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                    <div class="progress" id="progress"></div>
+                </div>
+                <p id="current-file-text"></p>
+                <button type="button" id="convert-more-btn" class="reset-btn" style="display: none;">
+                    <i class="fas fa-plus" aria-hidden="true"></i> Convert More Files
+                </button>
+            </div>
+
+            <div id="batch-actions" class="batch-actions" style="display: none;">
+                <button type="button" id="download-zip-btn" class="zip-btn">
+                    <i class="fas fa-file-archive" aria-hidden="true"></i> Download All as ZIP
+                </button>
+            </div>
+
+            <div class="preview-area" id="preview-area"></div>
+        </div>
+
+        <section class="content-section">
+            <div class="guide-article">
+                <h2>Why Convert HEIC and TIFF to PDF in Your Browser?</h2>
+                <p>Modern iPhones save photos in <strong>HEIC / HEIF</strong> format, while office scanners and fax workflows frequently output <strong>TIFF / TIF</strong> files. Many portals, email clients, and Windows or Android viewers cannot open HEIC or multi-page TIFF files reliably. Converting them to PDF makes every page universally readable.</p>
+                <p>Unlike cloud converters that upload your personal photos or sensitive scans to remote servers, this tool decodes HEIC, HEIF, and multi-page TIFF files directly inside your browser. Nothing leaves your device, and you can reorder, rotate, resize to A4 or US Letter, and merge pages before downloading.</p>
+                <p>Need to convert standard web images like JPG, PNG, WebP, SVG, or AVIF? Use our main <a href="/">Image to PDF Converter</a> or read the <a href="/guide">complete Image to PDF Guide</a>.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <ul class="footer-links">
+                <li><a href="/">Image to PDF</a></li>
+                <li><a href="/heic-tiff-to-pdf">HEIC &amp; TIFF to PDF</a></li>
+                <li><a href="/guide">Complete Guide</a></li>
+                <li><a href="https://www.imagecompress.in/privacy-policy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a></li>
+                <li><a href="https://www.imagecompress.in/terms-and-conditions/" target="_blank" rel="noopener noreferrer">Terms and Conditions</a></li>
+            </ul>
+            <ul class="footer-links footer-network" aria-label="Partner Tools">
+                <li><a href="https://invoicegenius.in/" target="_blank" rel="noopener">Invoice Generator</a></li>
+                <li><a href="https://calculatorfree.in/" target="_blank" rel="noopener">Online Calculators</a></li>
+                <li><a href="https://mytempmails.com/" target="_blank" rel="noopener">Temp Mail</a></li>
+                <li><a href="https://freeyoutubetools.com/" target="_blank" rel="noopener">YouTube Tools</a></li>
+                <li><a href="https://snowdaycalculatorfree.com/" target="_blank" rel="noopener">Snow Day Calculator</a></li>
+            </ul>
+            <p class="copyright-text">&copy; 2026 imagecompress.in</p>
+        </div>
+    </footer>
+
+    <script src="/vendor/pdf-lib.min.js"></script>
+    <script src="/vendor/heic2any.min.js"></script>
+    <script src="/vendor/UTIF.js"></script>
+    <script src="/heic-tiff.js"></script>
+</body>
+</html>

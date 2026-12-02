@@ -15,11 +15,12 @@ app.use((req, res, next) => {
         'Content-Security-Policy',
         [
             "default-src 'self'",
-            "script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com",
+            "script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com",
+            "worker-src 'self' blob:",
             "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com",
             "font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com",
             "img-src 'self' data: blob: https:",
-            "connect-src 'self' blob: https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net",
+            "connect-src 'self' blob: data: https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net",
             "frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com",
             "object-src 'none'",
             "base-uri 'self'"
@@ -27,6 +28,10 @@ app.use((req, res, next) => {
     );
     next();
 });
+
+// Canonical clean-URL redirects
+app.get('/heic-tiff-to-pdf.html', (req, res) => res.redirect(301, '/heic-tiff-to-pdf'));
+app.get('/guide.html', (req, res) => res.redirect(301, '/guide'));
 
 const LONG_CACHE_EXTS = new Set(['.js', '.css', '.png', '.jpg', '.jpeg', '.webp', '.svg', '.ico', '.woff2', '.webmanifest']);
 
@@ -46,6 +51,16 @@ app.use(
 app.get('/', (req, res) => {
     res.setHeader('Cache-Control', 'public, max-age=300');
     res.sendFile(path.join(__dirname, 'public', 'index.html'));
+});
+
+app.get('/heic-tiff-to-pdf', (req, res) => {
+    res.setHeader('Cache-Control', 'public, max-age=300');
+    res.sendFile(path.join(__dirname, 'public', 'heic-tiff-to-pdf.html'));
+});
+
+app.get('/guide', (req, res) => {
+    res.setHeader('Cache-Control', 'public, max-age=300');
+    res.sendFile(path.join(__dirname, 'public', 'guide.html'));
 });
 
 app.use((req, res) => {
