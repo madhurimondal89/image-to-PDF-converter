@@ -204,9 +204,11 @@ p.subtitle {
 }
 
 .alt-format-note {
-    margin-top: var(--space-sm);
+    max-width: none;
+    margin: var(--space-sm) auto 0;
     font-size: var(--text-sm);
     color: var(--color-muted);
+    text-align: center;
 }
 
 .alt-format-note a,
@@ -278,17 +280,25 @@ p.subtitle {
 .guide-cta {
     display: flex;
     flex-wrap: wrap;
+    align-items: center;
     gap: var(--space-sm);
     margin-top: var(--space-lg);
 }
 
-.guide-cta .convert-btn {
+.guide-article .guide-cta a.convert-btn,
+.guide-article .guide-cta a.zip-btn {
     width: auto;
+    height: 48px;
+    padding: 0 var(--space-lg);
     text-decoration: none;
 }
 
-.guide-cta .zip-btn {
-    text-decoration: none;
+.guide-article .guide-cta a.convert-btn {
+    color: var(--color-accent-ink);
+}
+
+.guide-article .guide-cta a.zip-btn {
+    color: var(--color-ink);
 }
 
 /* Staging Queue (Dose sunken plastic tray) */
