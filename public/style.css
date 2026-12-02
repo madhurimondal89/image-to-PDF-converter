@@ -265,6 +265,11 @@ p.subtitle {
     margin-left: 0;
 }
 
+.guide-article h1 {
+    font-size: clamp(1.45rem, 2.4vw, 1.9rem);
+    text-wrap: wrap;
+}
+
 .guide-article h2 {
     font-family: var(--font-display);
     font-size: var(--text-xl);
