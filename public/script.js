@@ -7,9 +7,13 @@ document.addEventListener('DOMContentLoaded', () => {
         'image/png',
         'image/webp',
         'image/gif',
-        'image/bmp'
+        'image/bmp',
+        'image/svg+xml',
+        'image/avif',
+        'image/x-icon',
+        'image/vnd.microsoft.icon'
     ]);
-    const ALLOWED_EXTS = new Set(['.jpg', '.jpeg', '.png', '.webp', '.gif', '.bmp']);
+    const ALLOWED_EXTS = new Set(['.jpg', '.jpeg', '.png', '.webp', '.gif', '.bmp', '.svg', '.avif', '.ico']);
 
     // Accessible Accordion
     const accordionHeaders = document.querySelectorAll('.accordion-header');
@@ -267,7 +271,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const ext = getExtension(file.name);
             const isValidMime = file.type ? ALLOWED_TYPES.has(file.type) : true;
             if (!isValidMime || !ALLOWED_EXTS.has(ext)) {
-                errors.push(`"${file.name}" skipped (supported: JPG, PNG, WebP, GIF, BMP).`);
+                errors.push(`"${file.name}" skipped (supported: JPG, PNG, WebP, GIF, BMP, SVG, AVIF, ICO).`);
                 continue;
             }
             if (file.size > MAX_FILE_SIZE) {
@@ -419,8 +423,14 @@ document.addEventListener('DOMContentLoaded', () => {
                 el.src = imgUrl;
             });
 
-            const srcW = img.naturalWidth || img.width;
-            const srcH = img.naturalHeight || img.height;
+            const isSvg = getExtension(file.name) === '.svg' || file.type === 'image/svg+xml';
+            let srcW = img.naturalWidth || img.width || 1200;
+            let srcH = img.naturalHeight || img.height || 900;
+            if (isSvg && Math.max(srcW, srcH) < 1000) {
+                const boost = Math.min(8, Math.ceil(1200 / Math.max(1, Math.max(srcW, srcH))));
+                srcW *= boost;
+                srcH *= boost;
+            }
             const swap = rotation === 90 || rotation === 270;
 
             const canvas = document.createElement('canvas');
@@ -430,7 +440,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const ctx = canvas.getContext('2d');
             ctx.translate(canvas.width / 2, canvas.height / 2);
             ctx.rotate((rotation * Math.PI) / 180);
-            ctx.drawImage(img, -srcW / 2, -srcH / 2);
+            ctx.drawImage(img, -srcW / 2, -srcH / 2, srcW, srcH);
 
             const pngBlob = await new Promise((resolve, reject) => {
                 canvas.toBlob(
