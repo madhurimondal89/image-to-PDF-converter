@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Image to PDF Converter - Free & Easy Online Tool</title>
-    <meta name="description" content="Easily convert your images (JPG, PNG, WebP, GIF, BMP) to high-quality PDF files for free right in your browser. Fast, 100% private, no server uploads!">
+    <meta name="description" content="Easily convert JPG, PNG, WebP, GIF, BMP, SVG, AVIF, and ICO images to high-quality PDF files for free right in your browser. Fast, 100% private, no server uploads!">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="theme-color" content="#6a11cb">
     <link rel="canonical" href="https://image-to-pdf.imagecompress.in/">
@@ -14,7 +14,7 @@
     <meta property="og:site_name" content="ImageCompress.in">
     <meta property="og:url" content="https://image-to-pdf.imagecompress.in/">
     <meta property="og:title" content="Image to PDF Converter - Free, Fast &amp; 100% Private">
-    <meta property="og:description" content="Convert JPG, PNG, WebP, GIF, and BMP images to PDF directly in your browser. Merge multiple images into one PDF with zero server uploads.">
+    <meta property="og:description" content="Convert JPG, PNG, WebP, GIF, BMP, SVG, AVIF, and ICO images to PDF directly in your browser. Merge multiple images into one PDF with zero server uploads.">
     <meta property="og:image" content="https://image-to-pdf.imagecompress.in/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -22,7 +22,7 @@
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Image to PDF Converter - Free &amp; 100% Private">
-    <meta name="twitter:description" content="Convert JPG, PNG, WebP, GIF, and BMP images to PDF directly in your browser. No server uploads required.">
+    <meta name="twitter:description" content="Convert JPG, PNG, WebP, GIF, BMP, SVG, AVIF, and ICO images to PDF directly in your browser. No server uploads required.">
     <meta name="twitter:image" content="https://image-to-pdf.imagecompress.in/og-image.png">
 
     <!-- Favicon & Manifest -->
@@ -42,7 +42,7 @@
       "@type": "WebApplication",
       "name": "Image to PDF Converter",
       "url": "https://image-to-pdf.imagecompress.in/",
-      "description": "A free online tool to convert JPG, PNG, WebP, GIF, and BMP images to PDF documents directly in your browser with complete privacy.",
+      "description": "A free online tool to convert JPG, PNG, WebP, GIF, BMP, SVG, AVIF, and ICO images to PDF documents directly in your browser with complete privacy.",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "All",
       "browserRequirements": "Requires JavaScript. Runs locally in modern browsers.",
@@ -71,7 +71,7 @@
       "step": [{
         "@type": "HowToStep",
         "name": "Step 1: Select Your Images",
-        "text": "Click the upload area or drag and drop your image files (JPG, PNG, WebP, GIF, BMP) into the box. You can select up to 25 images at a time.",
+        "text": "Click the upload area or drag and drop your image files (JPG, PNG, WebP, GIF, BMP, SVG, AVIF, ICO) into the box. You can select up to 25 images per batch.",
         "url": "https://image-to-pdf.imagecompress.in/#upload-form"
       },{
         "@type": "HowToStep",
@@ -103,7 +103,7 @@
         "name": "What image formats are supported?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We support JPG, JPEG, PNG, WebP, GIF, and BMP image formats, with an option to export each image separately or merge them into a single PDF."
+          "text": "We support JPG, JPEG, PNG, WebP, GIF, BMP, SVG, AVIF, and ICO image formats (up to 25 files per batch), with an option to export each image separately or merge them into a single PDF."
         }
       },{
         "@type": "Question",
@@ -157,7 +157,10 @@
             <a href="/" class="logo-link">
                 <img src="logo.png" alt="ImageCompress.in Logo" class="header-logo">
             </a>
-            <nav class="main-nav" aria-label="Main Navigation">
+            <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">
+                <i class="fas fa-bars" aria-hidden="true"></i> Menu
+            </button>
+            <nav id="main-nav" class="main-nav" aria-label="Main Navigation">
                 <ul>
                     <li><a href="/" aria-current="page">Image to PDF</a></li>
                     <li><a href="/heic-tiff-to-pdf">HEIC &amp; TIFF to PDF</a></li>
@@ -256,7 +259,7 @@
                     </button>
                     <div id="acc-howto" class="accordion-content">
                         <ol class="how-to-list">
-                            <li><strong>Select Your Images:</strong> Click the upload area or drag and drop up to 25 images (JPG, PNG, WebP, GIF, BMP) into the box.</li>
+                            <li><strong>Select Your Images:</strong> Click the upload area or drag and drop up to 25 images per batch (JPG, PNG, WebP, GIF, BMP, SVG, AVIF, ICO) into the box.</li>
                             <li><strong>Customize &amp; Convert:</strong> Drag to reorder, rotate images, pick Page Size (Fit/A4/Letter) &amp; Margin, or check "Merge all into a single PDF", then click "Convert to PDF".</li>
                             <li><strong>Download Your PDF:</strong> Your PDFs are generated locally in your browser in seconds. Click "Download PDF" to save them.</li>
                         </ol>
@@ -286,7 +289,7 @@
                     <div id="acc-faq" class="accordion-content">
                         <div class="faq-section">
                             <div class="faq-item"><h3>Is this image to PDF converter free to use?</h3><p>Yes, our online tool is 100% free for everyone. There are no hidden costs, subscription fees, or limits on the number of conversions.</p></div>
-                            <div class="faq-item"><h3>What image formats are supported?</h3><p>We support JPG, JPEG, PNG, WebP, GIF, BMP, SVG, AVIF, and ICO image formats, with an option to merge multiple images into one PDF.</p></div>
+                            <div class="faq-item"><h3>What image formats are supported?</h3><p>We support JPG, JPEG, PNG, WebP, GIF, BMP, SVG, AVIF, and ICO image formats (up to 25 files per batch), with an option to merge multiple images into one PDF.</p></div>
                             <div class="faq-item"><h3>Are my uploaded files safe and private?</h3><p>Yes, 100%. Everything runs locally in your browser, so your images are never sent to or stored on any server.</p></div>
                         </div>
                     </div>
@@ -303,8 +306,8 @@
                             <p>Scanned receipts, handwritten notes, and phone photos are hard to share in sequence as loose image files. Packing them into a PDF keeps the page order, margins, and layout consistent on every phone, laptop, or printer.</p>
                             <h3>Common Uses for Photo to PDF</h3>
                             <p>Students combine lecture-board photos into a single study packet, and applicants bundle ID scans or certificates into one attachment. With A4, US Letter, and Fit-to-Image sizing, your pages stay ready for email or print.</p>
-                            <h3>JPG, PNG, and WebP in One Place</h3>
-                            <p>You can drop mixed JPG, PNG, WebP, GIF, and BMP files together, rotate any sideways shot 90 degrees, and export either separate PDFs (as a ZIP) or one merged document.</p>
+                            <h3>JPG, PNG, WebP, SVG, and AVIF in One Place</h3>
+                            <p>You can drop mixed JPG, PNG, WebP, GIF, BMP, SVG, AVIF, and ICO files together, rotate any sideways shot 90 degrees, and export either separate PDFs (as a ZIP) or one merged document.</p>
                             <h3>Private by Design</h3>
                             <p>Every conversion runs locally inside your browser using client-side PDF generation. Your files never leave your device.</p>
                         </div>
@@ -341,6 +344,7 @@
     </footer>
 
     <script src="vendor/pdf-lib.min.js"></script>
+    <script src="nav.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
