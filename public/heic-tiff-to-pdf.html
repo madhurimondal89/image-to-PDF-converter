@@ -120,7 +120,7 @@
 
             <form id="upload-form">
                 <label for="file-upload-input" class="file-upload-wrapper">
-                    <img src="/upload.png" alt="" aria-hidden="true" class="upload-area-icon"/>
+                    <img src="/upload.png" alt="Upload HEIC or TIFF icon" class="upload-area-icon"/>
                     <p><strong>Click to browse</strong> or drag and drop your HEIC / TIFF files here</p>
                     <p class="upload-limit">HEIC, HEIF, TIFF, TIF (up to 25 files, processed locally)</p>
                     <input type="file" name="images" id="file-upload-input" class="sr-only" accept=".heic,.heif,.tif,.tiff,image/heic,image/heif,image/tiff" multiple>
@@ -183,8 +183,19 @@
         <section class="content-section">
             <div class="guide-article">
                 <h2>Why Convert HEIC and TIFF to PDF in Your Browser?</h2>
-                <p>Modern iPhones save photos in <strong>HEIC / HEIF</strong> format, while office scanners and fax workflows frequently output <strong>TIFF / TIF</strong> files. Many portals, email clients, and Windows or Android viewers cannot open HEIC or multi-page TIFF files reliably. Converting them to PDF makes every page universally readable.</p>
-                <p>Unlike cloud converters that upload your personal photos or sensitive scans to remote servers, this tool decodes HEIC, HEIF, and multi-page TIFF files directly inside your browser. Nothing leaves your device, and you can reorder, rotate, resize to A4 or US Letter, and merge pages before downloading.</p>
+                <p>Modern iPhones and iPads save photos in <strong>HEIC / HEIF</strong> format, while office scanners, document archiving tools, and fax servers frequently output <strong>TIFF / TIF</strong> files. Many web portals, email clients, and Windows or Android viewers cannot open HEIC or multi-page TIFF files reliably. Converting them to PDF makes every page universally readable on any device.</p>
+
+                <h2>How iPhone HEIC and HEIF Conversion Works</h2>
+                <p>Apple uses High Efficiency Image Container (HEIC) to store sharp photos at roughly half the file size of JPEG. When you drop up to 25 HEIC or HEIF files here, our browser-based decoder extracts the image frame locally and embeds it cleanly into a PDF page. You can rotate sideways shots 90 degrees, reorder photos in the staging queue, and choose <strong>Fit to Image</strong>, <strong>A4</strong>, or <strong>US Letter</strong> sizing before exporting.</p>
+
+                <h2>Multi-Page TIFF and Scanned Document Support</h2>
+                <p>Unlike standard image formats, a single TIFF file often holds multiple scanned pages inside one container. Standard browsers cannot render TIFF files directly, and many online tools only convert the first page. Our converter reads every image directory (IFD) inside your <code>.tif</code> or <code>.tiff</code> file and writes each page in sequence to the output PDF, preserving multi-page contracts, receipts, and forms.</p>
+
+                <h2>Merging, Margins, and Batch ZIP Export</h2>
+                <p>If you are combining multiple iPhone photos or separate TIFF scans into one application packet, enable <strong>Merge all into a single PDF</strong> and arrange the exact order using drag-and-drop or the arrow buttons. Use <strong>Small</strong> or <strong>Large</strong> margins when preparing files for physical printing so edge text is never clipped. For separate documents, leave merge unchecked and click <strong>Download All as ZIP</strong> once conversion finishes.</p>
+
+                <h2>100% Local Privacy</h2>
+                <p>Unlike cloud converters that upload your personal photos or sensitive scans to remote servers, all HEIC, HEIF, and TIFF decoding happens directly inside your browser tab. Your files never leave your device, and there are no upload limits or waiting queues.</p>
                 <p>Need to convert standard web images like JPG, PNG, WebP, SVG, or AVIF? Use our main <a href="/">Image to PDF Converter</a> or read the <a href="/guide">complete Image to PDF Guide</a>.</p>
             </div>
         </section>
