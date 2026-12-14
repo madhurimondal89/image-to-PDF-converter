@@ -94,19 +94,81 @@
 </head>
 <body>
     <header class="site-header">
-        <div class="header-container">
-            <a href="/" class="logo-link">
-                <img src="/logo.png" alt="ImageCompress.in Logo" class="header-logo">
+        <div class="header-content">
+            <a href="/" class="logo">
+                <img src="/icon.png" alt="Image to PDF" class="logo-mark">
+                <span class="logo-text">Image to PDF</span>
+                <span class="logo-badge">100% Local</span>
             </a>
-            <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">
-                <i class="fas fa-bars" aria-hidden="true"></i> Menu
-            </button>
-            <nav id="main-nav" class="main-nav" aria-label="Main Navigation">
-                <ul>
-                    <li><a href="/">Image to PDF</a></li>
-                    <li><a href="/guide">Guide</a></li>
-                    <li><a href="https://www.imagecompress.in/" target="_blank" rel="noopener noreferrer">Home</a></li>
-                </ul>
+            <nav class="main-nav" aria-label="Main Navigation">
+                <a href="https://www.imagecompress.in/" target="_blank" rel="noopener noreferrer">Home</a>
+                <a href="/">Image to PDF</a>
+                <a href="/heic-tiff-to-pdf" class="active">HEIC &amp; TIFF to PDF</a>
+                <a href="/guide">Guide</a>
+                <div class="nav-dropdown" id="tools-dropdown">
+                    <button type="button" class="nav-dropdown-btn" id="tools-dropdown-btn" aria-expanded="false" aria-haspopup="true">
+                        <span>Core Image Apps</span>
+                        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                            <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="nav-dropdown-menu" role="menu" aria-label="Core Image Apps">
+                        <div class="dropdown-header">
+                            <span class="dropdown-title">Core Image Apps</span>
+                            <span class="dropdown-kicker">INSTANT BROWSER PROCESSING</span>
+                        </div>
+                        <div class="dropdown-tools-list">
+                            <a href="https://image-compressor.imagecompress.in/" class="dropdown-tool-card" target="_blank" rel="noopener noreferrer" role="menuitem">
+                                <div class="tool-card-top">
+                                    <span class="tool-card-name">Image Compressor Pro</span>
+                                    <span class="tool-card-tag">JPG &bull; PNG &bull; WEBP</span>
+                                </div>
+                                <span class="tool-card-desc">Compress up to 20 images at once with adjustable quality and instant browser preview.</span>
+                                <span class="tool-card-cta">Open Tool &rarr;</span>
+                            </a>
+                            <a href="https://image-resizer.imagecompress.in/" class="dropdown-tool-card" target="_blank" rel="noopener noreferrer" role="menuitem">
+                                <div class="tool-card-top">
+                                    <span class="tool-card-name">Image Resizer Pro</span>
+                                    <span class="tool-card-tag">PX &bull; % &bull; PRESETS</span>
+                                </div>
+                                <span class="tool-card-desc">Resize up to 20 images at once by exact pixels, percentage, or social presets with zero server uploads.</span>
+                                <span class="tool-card-cta">Open Tool &rarr;</span>
+                            </a>
+                            <a href="https://convert-to-jpg.imagecompress.in/" class="dropdown-tool-card" target="_blank" rel="noopener noreferrer" role="menuitem">
+                                <div class="tool-card-top">
+                                    <span class="tool-card-name">Convert to JPG</span>
+                                    <span class="tool-card-tag">PNG / WEBP &rarr; JPG</span>
+                                </div>
+                                <span class="tool-card-desc">Turn PNG, WebP, and GIF images into universal, lightweight JPG files instantly inside your browser.</span>
+                                <span class="tool-card-cta">Open Tool &rarr;</span>
+                            </a>
+                            <a href="https://convert-from-jpg.imagecompress.in/" class="dropdown-tool-card" target="_blank" rel="noopener noreferrer" role="menuitem">
+                                <div class="tool-card-top">
+                                    <span class="tool-card-name">Convert from JPG</span>
+                                    <span class="tool-card-tag">JPG &rarr; PNG / WEBP</span>
+                                </div>
+                                <span class="tool-card-desc">Convert standard JPG photos into transparent-ready PNG, modern WebP, or GIF formats in seconds.</span>
+                                <span class="tool-card-cta">Open Tool &rarr;</span>
+                            </a>
+                            <a href="https://color-picker.imagecompress.in/" class="dropdown-tool-card" target="_blank" rel="noopener noreferrer" role="menuitem">
+                                <div class="tool-card-top">
+                                    <span class="tool-card-name">Color Picker Pro</span>
+                                    <span class="tool-card-tag">HEX &bull; OKLCH &bull; PALETTE</span>
+                                </div>
+                                <span class="tool-card-desc">Pick pixel-accurate colors, extract dominant palettes, and export design tokens 100% inside your browser.</span>
+                                <span class="tool-card-cta">Open Tool &rarr;</span>
+                            </a>
+                            <a href="https://imageeditor.imagecompress.in/" class="dropdown-tool-card" target="_blank" rel="noopener noreferrer" role="menuitem">
+                                <div class="tool-card-top">
+                                    <span class="tool-card-name">Image Editor</span>
+                                    <span class="tool-card-tag">EDIT &bull; FILTERS</span>
+                                </div>
+                                <span class="tool-card-desc">Edit, adjust, filter, crop, and enhance your images directly inside your browser with zero uploads.</span>
+                                <span class="tool-card-cta">Open Tool &rarr;</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
             </nav>
         </div>
     </header>

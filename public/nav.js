@@ -1,10 +1,25 @@
 document.addEventListener('DOMContentLoaded', () => {
-    const toggle = document.querySelector('.nav-toggle');
-    const nav = document.querySelector('.main-nav');
-    if (!toggle || !nav) return;
+    const toolsDropdown = document.getElementById('tools-dropdown');
+    const toolsDropdownBtn = document.getElementById('tools-dropdown-btn');
+    if (!toolsDropdown || !toolsDropdownBtn) return;
 
-    toggle.addEventListener('click', () => {
-        const isOpen = nav.classList.toggle('is-open');
-        toggle.setAttribute('aria-expanded', String(isOpen));
+    toolsDropdownBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isOpen = toolsDropdown.classList.toggle('open');
+        toolsDropdownBtn.setAttribute('aria-expanded', String(isOpen));
+    });
+
+    document.addEventListener('click', (e) => {
+        if (!toolsDropdown.contains(e.target)) {
+            toolsDropdown.classList.remove('open');
+            toolsDropdownBtn.setAttribute('aria-expanded', 'false');
+        }
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && toolsDropdown.classList.contains('open')) {
+            toolsDropdown.classList.remove('open');
+            toolsDropdownBtn.setAttribute('aria-expanded', 'false');
+        }
     });
 });
